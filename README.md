@@ -48,6 +48,9 @@ Modern ve kullanıcı dostu bir arayüze sahip, film ve dizi içeriklerini keşf
 
 **Ela Avcı**
 
+🙏 Kaynak ve Teşekkür
+Bu proje, YouTube içerik üreticisi Emin Başbayan'ın eğitiminden yararlanılarak geliştirilmiş ve kişisel çalışmalarla genişletilmiştir.
+
 [GitHub Profilim](https://github.com/elaavc)
 
 ---
@@ -92,5 +95,8 @@ A responsive movie website project designed to explore movies and TV shows throu
 ## 👩‍💻 Developer
 
 **Ela Avcı**
+
+🙏 Credits & Acknowledgements
+This project was developed with guidance from Emin Başbayan's YouTube tutorial and further extended through personal improvements.
 
 [My GitHub Profile](https://github.com/elaavc)
